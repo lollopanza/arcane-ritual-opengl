@@ -1,0 +1,19 @@
+# Visual Studio and editor state
+.vs/
+.vscode/
+ipch/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+
+# Build output
+bin/
+obj/
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.tlog/
+*.lastbuildstate
+*.log

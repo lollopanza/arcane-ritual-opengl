@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Sorgenti">
+      <UniqueIdentifier>{DAAB8DC5-0169-4E29-A31E-571A6C2421B3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Sorgenti\core">
+      <UniqueIdentifier>{F8F0A01D-1D42-488D-8B5C-620F169FCEAD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Sorgenti\graphics">
+      <UniqueIdentifier>{69D2F5A6-08BD-4696-B8DF-D5E81985FCBE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Sorgenti\scene">
+      <UniqueIdentifier>{D3976544-0424-4F72-8454-C0C99AFB5A24}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Sorgenti\game">
+      <UniqueIdentifier>{D9056951-07E8-4DA3-937E-E067E77F555A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shader">
+      <UniqueIdentifier>{CC27060C-C782-458A-9FBB-815D6950C898}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Sorgenti\ui">
+      <UniqueIdentifier>{E3EA1A48-989D-4AF9-925B-6CDA770159C4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Dipendenze">
+      <UniqueIdentifier>{4B4CB6FB-8354-4F3D-949C-750197EDE4F3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Documentazione">
+      <UniqueIdentifier>{AC68D048-4C84-4AA4-AB6C-F064BFEF7180}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\main.cpp">
+      <Filter>Sorgenti</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\Application.cpp">
+      <Filter>Sorgenti\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\Input.cpp">
+      <Filter>Sorgenti\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\graphics\MeshData.cpp">
+      <Filter>Sorgenti\graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="src\graphics\ShapeGenerator.cpp">
+      <Filter>Sorgenti\graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="src\graphics\HermiteCurve.cpp">
+      <Filter>Sorgenti\graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="src\graphics\Triangulation.cpp">
+      <Filter>Sorgenti\graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="src\graphics\Geometry.cpp">
+      <Filter>Sorgenti\graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="src\graphics\Shader.cpp">
+      <Filter>Sorgenti\graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="src\graphics\Renderer.cpp">
+      <Filter>Sorgenti\graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="src\graphics\BackgroundRenderer.cpp">
+      <Filter>Sorgenti\graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="src\graphics\PostProcessor.cpp">
+      <Filter>Sorgenti\graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="src\scene\Scene.cpp">
+      <Filter>Sorgenti\scene</Filter>
+    </ClCompile>
+    <ClCompile Include="src\game\Player.cpp">
+      <Filter>Sorgenti\game</Filter>
+    </ClCompile>
+    <ClCompile Include="src\game\Projectile.cpp">
+      <Filter>Sorgenti\game</Filter>
+    </ClCompile>
+    <ClCompile Include="src\game\Rune.cpp">
+      <Filter>Sorgenti\game</Filter>
+    </ClCompile>
+    <ClCompile Include="src\game\Ritual.cpp">
+      <Filter>Sorgenti\game</Filter>
+    </ClCompile>
+    <ClCompile Include="src\game\Collision.cpp">
+      <Filter>Sorgenti\game</Filter>
+    </ClCompile>
+    <ClCompile Include="src\game\Spirit.cpp">
+      <Filter>Sorgenti\game</Filter>
+    </ClCompile>
+    <ClCompile Include="src\game\Game.cpp">
+      <Filter>Sorgenti\game</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\BitmapFont.cpp">
+      <Filter>Sorgenti\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\Hud.cpp">
+      <Filter>Sorgenti\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\external\glad\src\gl.c">
+      <Filter>Dipendenze</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\core\Application.h">
+      <Filter>Sorgenti\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\GameConfig.h">
+      <Filter>Sorgenti\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\Input.h">
+      <Filter>Sorgenti\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\graphics\MeshData.h">
+      <Filter>Sorgenti\graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="src\graphics\ShapeGenerator.h">
+      <Filter>Sorgenti\graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="src\graphics\HermiteCurve.h">
+      <Filter>Sorgenti\graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="src\graphics\Triangulation.h">
+      <Filter>Sorgenti\graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="src\graphics\Geometry.h">
+      <Filter>Sorgenti\graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="src\graphics\Shader.h">
+      <Filter>Sorgenti\graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="src\graphics\Renderer.h">
+      <Filter>Sorgenti\graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="src\graphics\BackgroundRenderer.h">
+      <Filter>Sorgenti\graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="src\graphics\PostProcessor.h">
+      <Filter>Sorgenti\graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="src\scene\GeometryInstance.h">
+      <Filter>Sorgenti\scene</Filter>
+    </ClInclude>
+    <ClInclude Include="src\scene\Scene.h">
+      <Filter>Sorgenti\scene</Filter>
+    </ClInclude>
+    <ClInclude Include="src\game\Player.h">
+      <Filter>Sorgenti\game</Filter>
+    </ClInclude>
+    <ClInclude Include="src\game\Projectile.h">
+      <Filter>Sorgenti\game</Filter>
+    </ClInclude>
+    <ClInclude Include="src\game\Rune.h">
+      <Filter>Sorgenti\game</Filter>
+    </ClInclude>
+    <ClInclude Include="src\game\Ritual.h">
+      <Filter>Sorgenti\game</Filter>
+    </ClInclude>
+    <ClInclude Include="src\game\Collision.h">
+      <Filter>Sorgenti\game</Filter>
+    </ClInclude>
+    <ClInclude Include="src\game\Spirit.h">
+      <Filter>Sorgenti\game</Filter>
+    </ClInclude>
+    <ClInclude Include="src\game\Game.h">
+      <Filter>Sorgenti\game</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\BitmapFont.h">
+      <Filter>Sorgenti\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\Hud.h">
+      <Filter>Sorgenti\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\external\glad\include\glad\gl.h">
+      <Filter>Dipendenze</Filter>
+    </ClInclude>
+    <ClInclude Include="..\external\glad\include\KHR\khrplatform.h">
+      <Filter>Dipendenze</Filter>
+    </ClInclude>
+    <ClInclude Include="..\external\glfw\include\GLFW\glfw3.h">
+      <Filter>Dipendenze</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="shaders\basic.vert">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shaders\basic.frag">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shaders\background.vert">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shaders\background.frag">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shaders\flame.vert">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shaders\flame.frag">
+      <Filter>Shader</Filter>
+    </None>
+    <None Include="shaders\effect.vert"><Filter>Shader</Filter></None>
+    <None Include="shaders\spirit.frag"><Filter>Shader</Filter></None>
+    <None Include="shaders\ritual.frag"><Filter>Shader</Filter></None>
+    <None Include="shaders\shockwave.frag"><Filter>Shader</Filter></None>
+    <None Include="shaders\postprocess.vert"><Filter>Shader</Filter></None>
+    <None Include="shaders\bloom_extract.frag"><Filter>Shader</Filter></None>
+    <None Include="shaders\bloom_blur.frag"><Filter>Shader</Filter></None>
+    <None Include="shaders\postprocess.frag"><Filter>Shader</Filter></None>
+    <None Include="..\README.md">
+      <Filter>Documentazione</Filter>
+    </None>
+    <None Include="..\external\glad\LICENSE.txt">
+      <Filter>Dipendenze</Filter>
+    </None>
+    <None Include="..\external\glad\APACHE-2.0.txt">
+      <Filter>Dipendenze</Filter>
+    </None>
+    <None Include="..\external\glfw\LICENSE.txt">
+      <Filter>Dipendenze</Filter>
+    </None>
+    <None Include="..\external\glm\LICENSE.txt">
+      <Filter>Dipendenze</Filter>
+    </None>
+  </ItemGroup>
+</Project>

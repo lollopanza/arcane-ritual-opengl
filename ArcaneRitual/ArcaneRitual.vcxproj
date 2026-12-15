@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <ProjectGuid>{864A4B12-1D62-4FF1-A4F0-D9DA45C061AF}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <RootNamespace>ArcaneRitual</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset Condition="'$(PlatformToolset)' == '' and $([MSBuild]::VersionGreaterThanOrEquals('$(VisualStudioVersion)', '18.0'))">v145</PlatformToolset>
+    <PlatformToolset Condition="'$(PlatformToolset)' == ''">v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseDebugLibraries Condition="'$(Configuration)' == 'Debug'">true</UseDebugLibraries>
+    <UseDebugLibraries Condition="'$(Configuration)' == 'Release'">false</UseDebugLibraries>
+    <WholeProgramOptimization Condition="'$(Configuration)' == 'Release'">true</WholeProgramOptimization>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings" />
+  <ImportGroup Label="Shared" />
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <OutDir>$(MSBuildProjectDirectory)\..\bin\$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(MSBuildProjectDirectory)\..\obj\$(Platform)\$(Configuration)\</IntDir>
+    <TargetName>ArcaneRitual</TargetName>
+    <LocalDebuggerWorkingDirectory>$(OutDir)</LocalDebuggerWorkingDirectory>
+    <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
+    <LinkIncremental Condition="'$(Configuration)' == 'Debug'">true</LinkIncremental>
+    <LinkIncremental Condition="'$(Configuration)' == 'Release'">false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <WarningLevel>Level4</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <AdditionalIncludeDirectories>$(ProjectDir)src;$(ProjectDir)..\external\glad\include;$(ProjectDir)..\external\glfw\include;$(ProjectDir)..\external\glm;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>GLFW_DLL;GLFW_INCLUDE_NONE;WIN32_LEAN_AND_MEAN;NOMINMAX;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <TargetMachine>MachineX64</TargetMachine>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>$(ProjectDir)..\external\glfw\lib-vc2022;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>glfw3dll.lib;opengl32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)' == 'Debug'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)' == 'Release'">
+    <ClCompile>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="src\main.cpp" />
+    <ClCompile Include="src\core\Application.cpp" />
+    <ClCompile Include="src\core\Input.cpp" />
+    <ClCompile Include="src\graphics\MeshData.cpp" />
+    <ClCompile Include="src\graphics\ShapeGenerator.cpp" />
+    <ClCompile Include="src\graphics\HermiteCurve.cpp" />
+    <ClCompile Include="src\graphics\Triangulation.cpp" />
+    <ClCompile Include="src\graphics\Geometry.cpp" />
+    <ClCompile Include="src\graphics\Shader.cpp" />
+    <ClCompile Include="src\graphics\Renderer.cpp" />
+    <ClCompile Include="src\graphics\BackgroundRenderer.cpp" />
+    <ClCompile Include="src\graphics\PostProcessor.cpp" />
+    <ClCompile Include="src\scene\Scene.cpp" />
+    <ClCompile Include="src\game\Player.cpp" />
+    <ClCompile Include="src\game\Projectile.cpp" />
+    <ClCompile Include="src\game\Rune.cpp" />
+    <ClCompile Include="src\game\Ritual.cpp" />
+    <ClCompile Include="src\game\Collision.cpp" />
+    <ClCompile Include="src\game\Spirit.cpp" />
+    <ClCompile Include="src\game\Game.cpp" />
+    <ClCompile Include="src\ui\BitmapFont.cpp" />
+    <ClCompile Include="src\ui\Hud.cpp" />
+    <ClCompile Include="..\external\glad\src\gl.c">
+      <CompileAs>CompileAsC</CompileAs>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\core\Application.h" />
+    <ClInclude Include="src\core\GameConfig.h" />
+    <ClInclude Include="src\core\Input.h" />
+    <ClInclude Include="src\graphics\MeshData.h" />
+    <ClInclude Include="src\graphics\ShapeGenerator.h" />
+    <ClInclude Include="src\graphics\HermiteCurve.h" />
+    <ClInclude Include="src\graphics\Triangulation.h" />
+    <ClInclude Include="src\graphics\Geometry.h" />
+    <ClInclude Include="src\graphics\Shader.h" />
+    <ClInclude Include="src\graphics\Renderer.h" />
+    <ClInclude Include="src\graphics\BackgroundRenderer.h" />
+    <ClInclude Include="src\graphics\PostProcessor.h" />
+    <ClInclude Include="src\scene\GeometryInstance.h" />
+    <ClInclude Include="src\scene\Scene.h" />
+    <ClInclude Include="src\game\Player.h" />
+    <ClInclude Include="src\game\Projectile.h" />
+    <ClInclude Include="src\game\Rune.h" />
+    <ClInclude Include="src\game\Ritual.h" />
+    <ClInclude Include="src\game\Collision.h" />
+    <ClInclude Include="src\game\Spirit.h" />
+    <ClInclude Include="src\game\Game.h" />
+    <ClInclude Include="src\ui\BitmapFont.h" />
+    <ClInclude Include="src\ui\Hud.h" />
+    <ClInclude Include="..\external\glad\include\glad\gl.h" />
+    <ClInclude Include="..\external\glad\include\KHR\khrplatform.h" />
+    <ClInclude Include="..\external\glfw\include\GLFW\glfw3.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="shaders\basic.vert" />
+    <None Include="shaders\basic.frag" />
+    <None Include="shaders\background.vert" />
+    <None Include="shaders\background.frag" />
+    <None Include="shaders\flame.vert" />
+    <None Include="shaders\flame.frag" />
+    <None Include="shaders\effect.vert" />
+    <None Include="shaders\spirit.frag" />
+    <None Include="shaders\ritual.frag" />
+    <None Include="shaders\shockwave.frag" />
+    <None Include="shaders\postprocess.vert" />
+    <None Include="shaders\bloom_extract.frag" />
+    <None Include="shaders\bloom_blur.frag" />
+    <None Include="shaders\postprocess.frag" />
+    <None Include="..\README.md" />
+    <None Include="..\external\glad\LICENSE.txt" />
+    <None Include="..\external\glad\APACHE-2.0.txt" />
+    <None Include="..\external\glfw\LICENSE.txt" />
+    <None Include="..\external\glm\LICENSE.txt" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets" />
+  <Target Name="ValidateWindowsSdk" BeforeTargets="PrepareForBuild" Condition="'$(DesignTimeBuild)' != 'true'">
+    <!-- MSBuild resolves the SDK selector 10.0 into TargetPlatformVersion.
+         ucrt.props exposes TargetUniversalCRTVersion, not UCRTVersion. -->
+    <Error Code="ARSDK001"
+           Condition="'$(WindowsSDKDir)' == '' or '$(UCRTContentRoot)' == '' or '$(TargetPlatformVersion)' == '' or '$(TargetUniversalCRTVersion)' == ''"
+           Text="Windows SDK e Universal CRT non trovati. Aprire Visual Studio Installer &gt; Modifica &gt; Componenti singoli e installare un Windows 10/11 SDK completo per C++. Poi riaprire Visual Studio e il terminale e ricompilare." />
+    <Error Code="ARSDK002"
+           Condition="!Exists('$(UCRTContentRoot)\Include\$(TargetUniversalCRTVersion)\ucrt\math.h') or !Exists('$(UCRTContentRoot)\Include\$(TargetUniversalCRTVersion)\ucrt\assert.h') or !Exists('$(UCRTContentRoot)\Lib\$(TargetUniversalCRTVersion)\ucrt\x64\ucrt.lib') or !Exists('$(WindowsSDKDir)\Include\$(TargetPlatformVersion)\um\Windows.h') or !Exists('$(WindowsSDKDir)\Lib\$(TargetPlatformVersion)\um\x64\kernel32.lib')"
+           Text="Windows SDK/UCRT incompleto per x64. Riparare o installare il Windows 10/11 SDK da Visual Studio Installer; verificare che la versione SDK selezionata nelle proprieta del progetto sia installata." />
+  </Target>
+  <Target Name="CopyRuntimeDependencies" AfterTargets="Build">
+    <Copy SourceFiles="$(ProjectDir)..\external\glfw\lib-vc2022\glfw3.dll" DestinationFolder="$(OutDir)" SkipUnchangedFiles="true" />
+  </Target>
+  <Target Name="CopyShaderResources" AfterTargets="Build">
+    <Copy SourceFiles="$(ProjectDir)shaders\basic.vert;$(ProjectDir)shaders\basic.frag;$(ProjectDir)shaders\background.vert;$(ProjectDir)shaders\background.frag;$(ProjectDir)shaders\flame.vert;$(ProjectDir)shaders\flame.frag;$(ProjectDir)shaders\effect.vert;$(ProjectDir)shaders\spirit.frag;$(ProjectDir)shaders\ritual.frag;$(ProjectDir)shaders\shockwave.frag;$(ProjectDir)shaders\postprocess.vert;$(ProjectDir)shaders\bloom_extract.frag;$(ProjectDir)shaders\bloom_blur.frag;$(ProjectDir)shaders\postprocess.frag" DestinationFolder="$(OutDir)shaders\" SkipUnchangedFiles="true" />
+  </Target>
+</Project>
